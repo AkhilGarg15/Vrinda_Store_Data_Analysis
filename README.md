@@ -56,7 +56,7 @@ Vrinda-Store-Annual-Report/
 
 ## 🖼️ Dashboard Preview
 
-![Dashboard Preview](assets/dashboard_preview.png)
+![Dashboard Preview](dashboard_preview.png)
 
 ---
 
